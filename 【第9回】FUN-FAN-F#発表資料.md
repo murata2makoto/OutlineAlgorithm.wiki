@@ -1,5 +1,4 @@
-発表資料はここhttps://onedrive.live.com/edit.aspx?resid=4106E423DCEF597E!314164&ithint=file%2cpptx&authkey=!AKxPKNwvUZR4Q0M
-
+[発表資料](https://onedrive.live.com/embed?cid=4106E423DCEF597E&resid=4106E423DCEF597E%21314164&authkey=ADP5EQjCM6hUPYI&em=2)
 
 
 ソースコードはこのrepositoryにある。
